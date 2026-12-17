@@ -4,7 +4,7 @@
 }
 
 body {
-    background-color: #f3e8ff; /* Soft lavender background */
+    background-color: #f3e8ff; 
     display: flex;
     justify-content: center;
     align-items: center;
@@ -16,7 +16,7 @@ body {
     background-color: #ffffff;
     padding: 30px;
     border-radius: 10px;
-    box-shadow: 0 6px 20px rgba(107, 33, 168, 0.15); /* Subtle purple shadow */
+    box-shadow: 0 6px 20px rgba(107, 33, 168, 0.15); 
     width: 100%;
     max-width: 350px;
 }
@@ -30,19 +30,19 @@ h1 {
     text-align: center;
     margin-top: 0;
     margin-bottom: 20px;
-    color: #4c1d95; /* Deep purple heading */
+    color: #4c1d95; 
 }
 
 label {
     margin-bottom: 5px;
     font-weight: bold;
-    color: #5b21b6; /* Dark purple labels */
+    color: #5b21b6; 
 }
 
 input {
     padding: 10px;
     margin-bottom: 15px;
-    border: 2px solid #ddd6fe; /* Light purple border */
+    border: 2px solid #ddd6fe; 
     border-radius: 6px;
     font-size: 16px;
     outline: none;
@@ -50,10 +50,9 @@ input {
 }
 
 input:focus {
-    border-color: #7c3aed; /* Vibrant purple when clicked */
+    border-color: #7c3aed; 
 }
 
-/* Native HTML/CSS Validation Feedback */
 input:focus:invalid {
     border-color: #e11d48;
 }
@@ -64,7 +63,7 @@ input:valid {
 
 button, .logout-btn {
     padding: 12px;
-    background-color: #7c3aed; /* Vibrant purple button */
+    background-color: #7c3aed; 
     color: white;
     border: none;
     border-radius: 6px;
@@ -78,10 +77,9 @@ button, .logout-btn {
 }
 
 button:hover, .logout-btn:hover {
-    background-color: #5b21b6; /* Darker purple on hover */
+    background-color: #5b21b6; 
 }
 
-/* Screen Switching Logic (Pure CSS) */
 #dashboard {
     display: none;
     text-align: center;
